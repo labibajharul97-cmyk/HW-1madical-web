@@ -1,0 +1,538 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+header{
+    width: 100%;
+    position: fixed;
+    display: block;
+}
+.cont{
+    width: 100%;
+    height: 40px;
+    justify-content: space-around;
+    align-items: center;
+    display: flex;
+    background-color: rgb(202, 209, 230);
+    margin:0px auto ;
+    padding: 0px;
+}
+.cont .soc i{
+    padding-left: 10px;
+    cursor: pointer;
+}
+.cont .mail{
+    display: flex;
+    cursor: pointer;
+}
+.cont .mail i{
+    padding-right: 10px;
+    padding-top:17px ;
+    color: blue;
+}
+.cont .phone{
+    display: flex;
+    cursor: pointer;
+}
+.cont .phone i{
+    padding-right: 10px;
+    padding-top:17px ;
+    color: blue;
+}
+.nav{
+    width: 100%;
+    height: 70px;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0 auto;
+    padding: 0;
+    display: flex;
+    background-color: white;
+}
+.nav .navber ul{
+    display: flex;
+}
+.nav .logo{
+    cursor: pointer;
+}
+.nav .navber ul li{
+    list-style: none;
+    padding-left: 15px;
+    padding-right: 15px;
+    text-transform: uppercase;
+    font-family: "BBH Bogle", sans-serif;
+    font-size: 20px;
+    cursor: pointer;
+}
+.nav .btn1 input{
+    height: 40px;
+    border: 1px solid gray;
+    text-align: center;
+    outline: none;
+    direction: none;
+    background: linear-gradient(45deg, rgb(98, 137, 223), rgb(165, 152, 223));
+    color: azure;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.nav .navber ul li:hover{
+    color: red;
+    transition: all 0.3s ease-in-out 0.1s;
+}
+.nav .btn1 input:hover{
+    color: white;
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    box-shadow: 3px 3px 30px rgba(0, 0, 0, 0.2);
+}
+.sec1{
+    background: url(xbanner2.png.pagespeed.ic.B9cM6-Ibkd.webp);
+    background-repeat: no-repeat;
+    margin: 0 auto;
+    padding-top: 272px;
+    justify-content: center;
+    background-position: center;  
+}
+.sec1 .st1{
+   padding-bottom: 256px;
+   padding-left: 57px;
+}
+.sec1 .st1 h1{
+    font-size: 70px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    letter-spacing: 2px;
+    padding: 10px;
+    line-height: 10px;
+}
+.sec1 .st1 h2{
+    font-size: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 2px;
+    font-weight: 400;
+    padding: 5px;
+    
+}
+.sec1 .st1 p{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 2px;
+    width: 50%;
+    padding: 10px;
+}
+.sec1 .st1 input{
+    height: 40px;
+    border: 1px solid gray;
+    text-align: center;
+    outline: none;
+    direction: none;
+    background: linear-gradient(45deg, rgb(98, 137, 223), rgb(165, 152, 223));
+    color: azure;
+    border-radius: 30px;
+    cursor: pointer 
+}
+.sec1 .st1 input:hover{
+    color: white;
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    box-shadow: 3px 3px 30px rgba(0, 0, 0, 0.2);
+}
+.sec2{
+    display: flex;
+    margin: -118px 0px;
+    justify-content: space-around;
+    background:linear-gradient(45deg, rgba(236, 62, 207, 0.788), rgb(74, 213, 255));
+    align-items: center;
+    height: 300px;
+}
+.sec2 div i{
+    font-size: 40px;
+    color: whitesmoke;
+}
+.sec2 div h2{
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 2px;
+    font-weight: bold;   
+}
+.sec2 div input{
+    width: 150px;
+    height: 40px;
+    border: 1px solid gray;
+    text-align: center;
+    outline: none;
+    direction: none;
+    background: linear-gradient(45deg, rgb(98, 137, 223), rgb(165, 152, 223));
+    color: azure;
+    border-radius: 30px;
+    cursor: pointer 
+
+}
+.sec2 div input:hover{
+    color: white;
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    box-shadow: 3px 3px 30px rgba(0, 0, 0, 0.2);
+}
+.sec3{
+    display: flex;
+    margin: 160px 28px;
+}
+.sec3 .textsp3{
+    width: 50%;
+    padding-top: 87px;
+    padding-left: 177px;
+}
+.sec3 .textsp3 h2{
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;   
+}
+.sec3 .textsp3 h1{
+    font-size: 50px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 50px;
+}
+.sec3 .textsp3 p{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 2px;
+}
+.sec3 .textsp3 input{
+    width: 150px;
+    height: 40px;
+    border: 1px solid gray;
+    text-align: center;
+    outline: none;
+    direction: none;
+    background: linear-gradient(45deg, rgb(98, 137, 223), rgb(165, 152, 223));
+    color: azure;
+    border-radius: 30px;
+    cursor: pointer 
+}
+.sec3 .textsp3 input:hover{
+    color: white;
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    box-shadow: 3px 3px 30px rgba(0, 0, 0, 0.2);
+}
+.sec3 .pic2{
+    background-image: url(x1.png.pagespeed.ic.U_DRbIH0OK.webp);
+    background-repeat:no-repeat ;
+    padding-left: 210px;
+    padding-top: 240px;
+}
+.sec4{
+    margin: -150px auto;
+    background: linear-gradient(45deg, rgb(248, 217, 217), rgb(226, 211, 240));
+    width: 100%;
+    height: 1165px;
+}
+.sec4 .textsp4{
+    text-align: center;
+    margin-bottom: 100px;
+}
+.sec4 .textsp4 h1{
+    font-size: 50px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.sec4 .textsp4 p{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 2px;
+    width: 50%;
+    margin-left: 26%;
+}
+.sec4 .picma,.picmb{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+.sec4 .picma .pica{
+    border: 1px solid transparent;
+    height: 450px;
+    width: 360px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 5px 3px 30px rgba(0, 0, 0, 0.2);
+    margin: 20px;
+    margin-top:-60px ;
+}
+.sec4 .picma .pica h2{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    padding-left: 20px;
+}
+.sec4 .picma .pica p{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 2px;
+    padding-left: 20px;
+}
+.sec4 .picma .pica img:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    box-shadow: 5px 3px 30px rgba(0, 0, 0, 0.2);
+    border-radius: 30px;
+    cursor: pointer;
+}
+.sec4 .picmb .picb{
+    border: 1px solid transparent;
+    height: 450px;
+    width: 360px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 5px 3px 30px rgba(0, 0, 0, 0.2);
+    margin: 20px;
+    margin-top:20px ;
+}
+.sec4 .picmb .picb h2{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    padding-left: 20px;
+}
+.sec4 .picmb .picb p{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 2px;
+    padding-left: 20px;
+}
+.sec4 .picmb .picb img:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    box-shadow: 5px 3px 30px rgba(0, 0, 0, 0.2);
+    border-radius: 30px;
+    cursor: pointer;
+}
+.sec5 .massage img{
+    width: 100%;
+    height: 300px;
+    margin-top: 150px;
+    color: black;
+}
+.sec5 .massage p{
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+    height: 300px;
+    margin: -305px auto;
+    color: whitesmoke;
+    position: absolute;
+    background:rgba(40, 41, 41, 0.4);
+
+}
+.sec6{
+    width: 100%;
+    height: 200px;
+}
+.sec6 .textsp6{
+    justify-content: space-around;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: -5px;
+    display: flex;
+    background-color: rgb(184, 196, 214);
+}
+.sec6 .textsp6 h2{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.sec7 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.sec7 .textsp7{
+    width: 30%;
+    padding-right: 110px;
+
+}
+.sec7 .textsp7 i{
+    font-size: 50px;
+    color: rgba(5, 155, 255, 0.966);
+}
+.sec7 .textsp7 h2{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;   
+}
+.sec7 .textsp7 p{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 2px;
+    font-weight: 400;
+}
+.sec7 img{
+    border-radius: 50px;
+    box-shadow: 3px 3px 30px;
+}
+hr{
+    width: 80%;
+    justify-content: center;
+    margin-top: 70px;
+}
+.sec8{
+    margin: 50px auto;
+    background: linear-gradient(45deg, rgb(248, 217, 217), rgb(226, 211, 240));
+    width: 100%;
+    height:570px;
+}
+.sec8 h1{
+    margin-left:350px ;
+    font-size: 50px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    letter-spacing: 2px;
+    line-height: 50px;
+}
+.sec8 .picc img{
+    width: 264px;
+    height: 250px;
+    border-radius: 200px;
+}
+.sec8 .picmc{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    margin: 145px auto;
+}
+.sec8 .picmc .picc{
+    border: 1px solid transparent;
+    height: 405px;
+    width: 263px;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 5px 3px 30px rgba(0, 0, 0, 0.2);
+    margin: 20px;
+    margin-top:-60px ;
+}
+.sec8 .picmc .picc h2{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    padding-left: 20px;
+}
+.sec8 .picmc .picc p{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 2px;
+    padding-left: 20px;
+}
+.sec8 .picmc .picc img:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    box-shadow: 5px 3px 30px rgba(0, 0, 0, 0.2);
+    border-radius: 30px;
+    cursor: pointer;
+}
+.sec9{
+    display: flex;
+}
+.sec9 .overlay-container {
+    position: relative;
+    width: 50%;
+    display: flex;
+}
+
+.sec9 .overlay-container img {
+    width: 100%;
+}
+
+.sec9 .overlay-text {
+    position: absolute;
+    background: rgba(127, 178, 245, 0.6);
+    color: white;
+    width: 100%;
+    height: 100%;
+    font-size: 16px;
+    border-radius: 5px;
+    text-transform: uppercase; 
+}
+.sec9 .overlay-text h2{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    padding-left: 20px;
+}
+.sec9 .overlay-text p{
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 2px;
+    font-weight: 400;
+    padding-left: 20px;
+}
+.sec9 .overlay-text input{
+    width: 150px;
+    height: 40px;
+    border: 1px solid gray;
+    text-align: center;
+    outline: none;
+    background: linear-gradient(45deg, rgb(98, 137, 223), rgb(165, 152, 223));
+    color: azure;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-left:25px;
+}
+.sec9 .overlay-text input:hover{
+    color: white;
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+    box-shadow: 3px 3px 30px rgba(0, 0, 0, 0.2);
+}
+footer{
+    width: 100%;
+    height: 500px;
+    background-color:rgb(48, 47, 47) ;
+    color: gray;
+}
+footer .fd{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 100px;
+    padding-right: 10px;
+}
+footer .fd .fd1{
+    width: 290px;
+    margin-left:235px;
+}
+footer .fd .fd2{
+    width:290px ;
+    margin-left:68px;
+}
+footer .fd .fd3{
+   width: 290px; 
+   margin-left: 68px;
+}
+footer .fd .fd4{
+    width: 290px;
+    margin-left: 60px;
+    margin-right: 50px;
+}
+footer .fd .fd1 img{
+    height: 70px;
+}
+footer .fd .fd1 i{
+    font-size:  20px;
+    padding-right: 10px;
+    cursor: pointer;
+}
+
+footer .fd0 p{
+    margin-top: 105px;
+    text-align: center;
+    width: 100%;
+    height: 50px ;
+    background-color: black;
+    font-size: 25px;
+    padding-top: 10px;
+
+}
